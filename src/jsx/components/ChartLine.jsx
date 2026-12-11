@@ -137,7 +137,7 @@ function LineChart({
         enabled: false
       },
       exporting: {
-        enabled: true,
+        enabled: false,
         buttons: {
           contextButton: {
             menuItems: restrict_data ? ['viewFullscreen', 'separator', 'downloadPNG', 'downloadPDF'] : ['viewFullscreen', 'separator', 'downloadPNG', 'downloadPDF', 'separator', 'downloadCSV'],
